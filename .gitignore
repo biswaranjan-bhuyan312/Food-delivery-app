@@ -1,0 +1,14 @@
+# Global ignores
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+.vscode/
+
+# Backend specific
+backend/node_modules/
+backend/.env
+
+# Frontend specific
+frontend/node_modules/
